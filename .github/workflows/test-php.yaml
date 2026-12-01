@@ -48,7 +48,7 @@ jobs:
       # https://github.com/marketplace/actions/check-php-syntax-errors
       - name: php-lint
         if: ${{ inputs.php-lint }}
-        uses: overtrue/phplint@b8f8ad7306170c61142dc72487c58b7e667a0132 # 9.8.2
+        uses: overtrue/phplint@8fcb7234d6c9aa0281f02abfa87ee25b070ad24f # 9.8.4
         with:
           options: ${{ inputs.php-lint-cmd }}
 
